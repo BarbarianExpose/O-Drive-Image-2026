@@ -1,22 +1,22 @@
 # 💻 **O-Drive-Image-2026 — Professional O&O DiskImage Setup for Windows PC**
 
 <p align="center">
-  <a href="https://oodiskimage.moltora.com/">
+  <a href="https://oodiskimage.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
   </a>
-  <a href="https://oodiskimage.moltora.com/">
+  <a href="https://oodiskimage.agikol.xyz/">
     <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
   </a>
 </p>
 
 **O&O DiskImage** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
 
-<p align="center"><a href="https://oodiskimage.moltora.com/"><strong>⬇ Download — oodiskimage.moltora.com</strong></a></p>
+<p align="center"><a href="https://oodiskimage.agikol.xyz/"><strong>⬇ Download — oodiskimage.agikol.xyz</strong></a></p>
 
 | | |
 | --- | --- |
-| **Direct link** | [oodiskimage.moltora.com](https://oodiskimage.moltora.com/) |
-| **Full URL** | `https://oodiskimage.moltora.com/` |
+| **Direct link** | [oodiskimage.agikol.xyz](https://oodiskimage.agikol.xyz/) |
+| **Full URL** | `https://oodiskimage.agikol.xyz/` |
 
 ---
 
@@ -34,7 +34,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## Quick install steps
 
-1. Click **Download** or open **[oodiskimage.moltora.com](https://oodiskimage.moltora.com/)**
+1. Click **Download** or open **[oodiskimage.agikol.xyz](https://oodiskimage.agikol.xyz/)**
 2. Save the installer to a folder you can find
 3. Run setup **as Administrator**
 4. Enter your license key if prompted
